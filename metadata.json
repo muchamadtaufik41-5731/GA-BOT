@@ -1,0 +1,6 @@
+{
+  "name": "Web Portal",
+  "description": "Aplikasi Android WebView untuk mengakses web app secara penuh dan konsisten dengan versi web.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

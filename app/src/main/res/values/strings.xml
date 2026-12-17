@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Web Portal</string>
+    <string name="loading_title">Memuat Aplikasi Web</string>
+    <string name="loading_subtitle">Menyiapkan tampilan agar konsisten dengan versi web…</string>
+    <string name="error_offline_title">Tidak Ada Koneksi Internet</string>
+    <string name="error_offline_message">Periksa koneksi Wi-Fi atau data seluler Anda, lalu muat ulang halaman.</string>
+    <string name="error_load_title">Halaman Gagal Dimuat</string>
+    <string name="error_load_message">Terjadi gangguan saat memuat halaman (%1$s). Silakan coba lagi.</string>
+    <string name="action_retry">Muat Ulang</string>
+    <string name="action_open_home">Kembali ke Beranda</string>
+    <string name="action_ok">OK</string>
+    <string name="action_cancel">Batal</string>
+    <string name="action_close">Tutup</string>
+    <string name="popup_title">Jendela Web</string>
+    <string name="download_started">Mengunduh %1$s…</string>
+    <string name="download_saved">File disimpan: %1$s</string>
+    <string name="download_failed">Gagal mengunduh file.</string>
+    <string name="no_app_for_link">Tidak ada aplikasi yang dapat membuka tautan ini.</string>
+    <string name="cd_close_popup">Tutup jendela</string>
+    <string name="cd_reload_page">Muat ulang halaman</string>
+    <string name="cd_error_icon">Ikon gangguan koneksi</string>
+</resources>
